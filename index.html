@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>同济大学三角洲大战场校队</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" aria-label="同济大学三角洲大战场校队主题网页">
+    <div class="paper-sky" aria-hidden="true">
+      <span class="paper-chip chip-a"></span>
+      <span class="paper-chip chip-b"></span>
+      <span class="paper-chip chip-c"></span>
+      <span class="paper-chip chip-d"></span>
+    </div>
+
+    <section class="hero">
+      <div class="map-sheet" id="mapSheet">
+        <div class="crease crease-one"></div>
+        <div class="crease crease-two"></div>
+        <div class="grid-lines"></div>
+        <div class="contour contour-a"></div>
+        <div class="contour contour-b"></div>
+        <div class="contour contour-c"></div>
+        <div class="route route-alpha"></div>
+        <div class="route route-bravo"></div>
+        <div class="pin pin-a"><span>A</span></div>
+        <div class="pin pin-b"><span>B</span></div>
+        <div class="pin pin-c"><span>C</span></div>
+        <div class="scan-line"></div>
+      </div>
+
+      <nav class="topline" aria-label="页面导航">
+        <a class="brand" href="#top" aria-label="同济大学三角洲大战场校队首页">
+          <span class="tongji-mark">同</span>
+          <span>
+            <strong>同济大学</strong>
+            <small>三角洲大战场校队</small>
+          </span>
+        </a>
+        <div class="nav-actions">
+          <a href="#roster">阵容</a>
+          <a href="#mission">战术</a>
+          <a href="#join">加入</a>
+        </div>
+      </nav>
+
+      <div class="hero-content" id="top">
+        <p class="eyebrow">TONGJI DELTA FORCE CAMPUS SQUAD</p>
+        <h1>同济蓝，集结于三角洲大战场</h1>
+        <p class="lead">
+          以严谨配合推进战线，以工程思维拆解局势。这里是属于同济玩家的大战场校队主页。
+        </p>
+        <div class="cta-row">
+          <a class="primary-btn" href="#join">申请试训</a>
+          <a class="ghost-btn" href="#mission">查看作战简报</a>
+        </div>
+      </div>
+
+      <aside class="brief-panel" aria-label="校队状态">
+        <div>
+          <span class="brief-label">CALLSIGN</span>
+          <strong>TJDF-1907</strong>
+        </div>
+        <div>
+          <span class="brief-label">STYLE</span>
+          <strong>控图 · 载具 · 协同</strong>
+        </div>
+        <div>
+          <span class="brief-label">BASE</span>
+          <strong>四平路 / 嘉定</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="paper-band" id="mission">
+      <div class="section-head">
+        <p class="eyebrow">FIELD BRIEFING</p>
+        <h2>战术地图不是背景，是第二块屏幕</h2>
+      </div>
+      <div class="brief-grid">
+        <article>
+          <span>01</span>
+          <h3>夺点节奏</h3>
+          <p>以前压小队撕开入口，工程位稳住载具线，支援位用复活点把优势钉在地图上。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>信息同步</h3>
+          <p>以方位、距离、血线和载具状态为基本语言，减少杂音，让每一次报点都能转成行动。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>同济气质</h3>
+          <p>稳、准、能复盘。把每场战斗当成一次动态系统优化，也把队友当成最可靠的结构件。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="roster" id="roster">
+      <div class="section-head">
+        <p class="eyebrow">SQUAD ROLES</p>
+        <h2>四人小队，像一张折好的作战纸</h2>
+      </div>
+      <div class="role-line">
+        <article class="role-card">
+          <b>突击</b>
+          <span>突破入口 / 清点</span>
+        </article>
+        <article class="role-card">
+          <b>工程</b>
+          <span>反甲 / 修载具</span>
+        </article>
+        <article class="role-card">
+          <b>侦察</b>
+          <span>开视野 / 标记</span>
+        </article>
+        <article class="role-card">
+          <b>支援</b>
+          <span>补给 / 复活点</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="join" id="join">
+      <div class="join-copy">
+        <p class="eyebrow">JOIN THE LINE</p>
+        <h2>下一次推进，需要你的坐标</h2>
+        <p>适合同济在校生、校友或同济社区玩家。无论你是枪线、载具、指挥还是剪辑，都可以成为校队的一部分。</p>
+      </div>
+      <form class="join-form">
+        <label>
+          昵称 / ID
+          <input type="text" placeholder="例如 TJ-Operator" aria-label="昵称或游戏 ID">
+        </label>
+        <label>
+          常用位置
+          <select aria-label="常用位置">
+            <option>突击</option>
+            <option>工程</option>
+            <option>侦察</option>
+            <option>支援</option>
+            <option>指挥 / 自由人</option>
+          </select>
+        </label>
+        <button type="button">发送试训信号</button>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
